@@ -3,6 +3,8 @@
 ## Abstract : <br>
 What is Multi-threading in operating system ? 
 
+![What is multi threading](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/What-is-multithreading.jpg)
+
 ## Introduction : <br>
 I will talk about Multi threading in operating systems , how it operates  , what are the advantages and disadvantages of Multi threading, And What are the types of Multi-threading.*
 
