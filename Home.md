@@ -1,1 +1,0 @@
-Welcome to the Secondproject of CIS Class under the name of Multi-Threading in Operating Systems
