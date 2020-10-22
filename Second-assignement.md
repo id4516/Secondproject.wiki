@@ -15,3 +15,7 @@ Multi-threading is close to multitasking but it have an Added option which it en
 It can run more than one thread at the moment , in a multicore computer or machine , two threads can run akin doing double the work a single thread.
 
 ### Advantages of Multi-threading :
+If cache missed in one of the threads , the other thread can take over and finish the work  and can cause to a fast execution in the machine and that's one of the best advantages of Multi-threading permetting the machine to work with a high performance and avoid crashes or cash misses.
+
+### Disadvantages of Multi-threading : 
+Anything have advantages and disadvantages and the disdvantage of Multi-threading is you can face a diffuculty writting your code , the multithreaded applications are hard to write , also it's hard to debugg , and it's hard to manage concurrency.
