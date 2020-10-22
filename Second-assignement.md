@@ -36,3 +36,7 @@ First one is many to many : It means that in this model we have multiple threads
 The second type is  Many to one  and it means that we have multiple threads that draw their way  to one kernel and then when a thread make a blocking call the entire process is blocked because we only have one kernel and one thread that is available at a time so multi-htreads can't acces the Multi processor at the same time .
 
 ![A picture of the second type](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/seconf.jpg)
+
+The third type is  One to one model  and in this type multi threads can work on a multi processor and the only problem with this thread is when a tread is created  the corresponding kernel is needed.
+
+![this pictures show the third type ](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/thir.jpg)
