@@ -40,3 +40,5 @@ The second type is  Many to one  and it means that we have multiple threads that
 The third type is  One to one model  and in this type multi threads can work on a multi processor and the only problem with this thread is when a tread is created  the corresponding kernel is needed.
 
 ![this pictures show the third type ](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/thir.jpg)
+
+## Methodology:
