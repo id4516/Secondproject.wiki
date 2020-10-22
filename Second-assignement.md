@@ -49,8 +49,8 @@ Found the way to run multiple tasks at the same time without crashes and the way
 
 ![Multi threading](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/1_KZYlc0wj2E3w-YiAbfYTnQ.png)
 
-# Conclusion : 
-Multi threading is better than single threading because it allow you to run multiple threads at the same moment while single threading only allow the one thread at a time and can crash is there's more than one thread. <br>
+##  Conclusion : 
+Multi threading is better than single threading because it allow you to run multiple threads at the same moment while single threading only allow the one thread at a time and can crash if there's more than one thread. <br>
 
 ## Future Works : 
 try to found the way to use single-threading without crashes like the crashes that happens in the second type of multi-threading which is Many to one threading where Multiple Threads find their way to one kernel and crashes the whole process. <br>
