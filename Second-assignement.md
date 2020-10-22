@@ -32,3 +32,5 @@ There's Three type of Multi-threading  :
 First one is many to many : It means that in this model we have multiple threads to same level of kernel threads. and the advantage of this model is if one thread is  blocked  , the machine order other thread to work  and the system does not lag or block when one thread crash.
 
 ![A picture that show what is the first type](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/First%20type.jpg)
+
+The second type is  Many to one  and it means that we have multiple threads that draw their way  to one kernel and then when a thread make a blocking call the entire process is blocked because we only have one kernel and one thread that is available at a time so multi-htreads can't acces the Multi processor at the same time .
