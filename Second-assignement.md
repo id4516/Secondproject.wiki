@@ -47,11 +47,15 @@ I researched how Multi-threading works and how it operate in a machine , and tha
 ## Result : 
 Found the way to run multiple tasks at the same time without crashes and the way is the use Multi-threading instead of using a single threading method because it allow multiple threads to find their way to the kernel and to run without any problems.
 
+![Multi threading](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/1_KZYlc0wj2E3w-YiAbfYTnQ.png)
+
 # Conclusion : 
 Multi threading is better than single threading because it allow you to run multiple threads at the same moment while single threading only allow the one thread at a time and can crash is there's more than one thread. <br>
 
 ## Future Works : 
 try to found the way to use single-threading without crashes like the crashes that happens in the second type of multi-threading which is Many to one threading where Multiple Threads find their way to one kernel and crashes the whole process. <br>
+
+![threads in python](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/threads-multithreading-in-python-edureka-528x274.png)
 
 ## References :
 “Multithreading (Computer Architecture).” Wikipedia, Wikimedia Foundation, 29 Sept. 2020, en.wikipedia.org/wiki/Multithreading_(computer_architecture). 
