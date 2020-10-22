@@ -6,7 +6,7 @@ What is Multi-threading in operating system ?
 ![What is multi threading](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/What-is-multithreading.jpg)
 
 ## Introduction : <br>
-I will talk about Multi threading in operating systems , how it operates  , what are the advantages and disadvantages of Multi threading, And What are the types of Multi-threading.
+I will talk about Multi threading in operating systems , how it operates  , what are the advantages and disadvantages of Multi threading, Difference between Multi and single threading And What are the types of Multi-threading.
 
 ### What is Multi-threading in operating system ? :
 Multi-threading is close to multitasking but it have an Added option which it enables to the Central Proccesing unit (cpu) the processing of different tasks at the same time , Multithreaded operating system run various background tasks
@@ -19,3 +19,6 @@ If cache missed in one of the threads , the other thread can take over and finis
 
 ### Disadvantages of Multi-threading : 
 Anything have advantages and disadvantages and the disdvantage of Multi-threading is you can face a diffuculty writting your code , the multithreaded applications are hard to write , also it's hard to debugg , and it's hard to manage concurrency.
+
+### This Picture shows the difference between Multi and single threading : 
+![Difference between Multi and single Threading ](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/4_01_ThreadDiagram.jpg)
