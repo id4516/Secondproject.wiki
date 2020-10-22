@@ -30,3 +30,5 @@ And this picture explain how A multi threading can run three task at the same ti
 There's Three type of Multi-threading  : 
 
 First one is many to many : It means that in this model we have multiple threads to same level of kernel threads. and the advantage of this model is if one thread is  blocked  , the machine order other thread to work  and the system does not lag or block when one thread crash.
+
+![A picture that show what is the first type](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/First%20type.jpg)
