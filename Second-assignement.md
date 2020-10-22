@@ -59,4 +59,5 @@ try to found the way to use single-threading without crashes like the crashes th
 
 ## References :
 “Multithreading (Computer Architecture).” Wikipedia, Wikimedia Foundation, 29 Sept. 2020, en.wikipedia.org/wiki/Multithreading_(computer_architecture). 
+
 “Multi-Threading Models in Process Management.” GeeksforGeeks, 16 Aug. 2019, www.geeksforgeeks.org/multi-threading-models-in-process-management/. 
