@@ -42,14 +42,16 @@ The third type is  One to one model  and in this type multi threads can work on 
 ![this pictures show the third type ](https://github.com/id4516/Secondproject/blob/master/Assignment%20%232/Documentation/thir.jpg)
 
 ## Methodology:
-I researched how Multi-threading works and how it operate in a machine , and that there's different types of multi threading that differ one of the other and also differ from the way they operate , many to many , many to one , one to one multi threading.
+I researched how Multi-threading works and how it operate in a machine , and that there's different types of multi threading that differ one of the other and also differ from the way they operate , many to many , many to one , one to one multi threading. <br>
 
 ## Result : 
+Found the way to run multiple tasks at the same time without crashes and the way is the use Multi-threading instead of using a single threading method because it allow multiple threads to find their way to the kernel and to run without any problems.
 
 # Conclusion : 
+Multi threading is better than single threading because it allow you to run multiple threads at the same moment while single threading only allow the one thread at a time and can crash is there's more than one thread. <br>
 
 ## Future Works : 
-try to found the way to use multi-threading without crashes like the crashes that happens in the second type of multi-threading which is Many to one threading where Multiple Threads find their way to one kernel and crashes the whole process.
+try to found the way to use single-threading without crashes like the crashes that happens in the second type of multi-threading which is Many to one threading where Multiple Threads find their way to one kernel and crashes the whole process. <br>
 
 ## References :
 “Multithreading (Computer Architecture).” Wikipedia, Wikimedia Foundation, 29 Sept. 2020, en.wikipedia.org/wiki/Multithreading_(computer_architecture). 
